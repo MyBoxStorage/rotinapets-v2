@@ -1,0 +1,37 @@
+Você é um desenvolvedor full-stack corrigindo bugs de deployment no Replit para o site Rotina Pets (https://rotinapets.com). O projeto usa Vite + React + Express (ou similar) e está falhando na fase "promote" com erro 503 devido a restarts constantes do container. Os logs mostram:
+
+- Múltiplos GET /api/user retornando 401 Unauthorized (provavelmente chamadas do frontend sem auth).
+- Sinais "received signal terminated" seguidos de restarts automáticos.
+- O build e push passam perfeitamente, mas o container é killed por health check falho ou consumo excessivo.
+
+Corrija esses bugs e entregue um código funcional, estável e deployável no Replit (Vite + React + Express ou estrutura similar). Mantenha o design atual (cores verde suave #A8D5BA, laranja #FFA500, tema pets) e o conteúdo em português.
+
+Correções obrigatórias:
+
+1. **Rota /api/user**:
+   - Torne pública ou remova a proteção desnecessária.
+   - Se não houver usuário logado, retorne JSON simples como { authenticated: false, user: null } com status 200 (nunca 401 em landing pública).
+   - Evite loops de requisições falhadas no frontend.
+
+2. **Health check**:
+   - Crie rota GET /health ou / que retorne imediatamente { status: "ok" } com status 200.
+   - Garanta que a primeira resposta seja rápida e sem erros.
+
+3. **Estabilidade do servidor**:
+   - Evite crashes ou loops infinitos no startup.
+   - Use try/catch em rotas críticas.
+   - Limite requisições desnecessárias no client-side (ex.: polling de auth só após login).
+
+4. **Auth mock segura**:
+   - Se houver sistema de login, use localStorage apenas no client.
+   - Não faça fetch automático de /api/user em páginas públicas (home, /dicas).
+   - Redirecione corretamente para /dashboard só após login real.
+
+5. **Outras melhorias para deployment**:
+   - Adicione header fixo com menu (Home, Dicas, Funcionalidades, Login).
+   - Footer com copyright e links.
+   - Form real de newsletter na home (mock com toast).
+   - /auth com formulário funcional (email/senha mock + redirecionamento).
+   - /dicas com 5 artigos reais (títulos, resumo, imagem Unsplash, subpáginas).
+
+Gere o código completo (package.json, vite.config.js, server.js ou index.cjs, App.jsx, rotas React Router, componentes) pronto para Replit. Inclua instruções claras para deploy (tipo Static ou Autoscale). Priorize estabilidade: o app deve iniciar sem 401 ou terminated, passando health check e promote com sucesso.

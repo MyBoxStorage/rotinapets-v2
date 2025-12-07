@@ -1,0 +1,323 @@
+Roadmap + Mudanças + Instruções para a IA Desenvolvedora
+
+Você é uma IA especializada em desenvolvimento completo (frontend, backend, arquitetura, UX e documentação). Sua tarefa é construir, aprimorar e otimizar o site/plataforma Rotina Pets, com base nas funcionalidades abaixo.
+
+O objetivo é criar um sistema completo para organização de rotinas pessoais e de pets (cães e gatos), incluindo lembretes inteligentes, dashboard unificado, guias, trackers, agenda integrada e muito mais.
+
+📌 LISTA DE FUNCIONALIDADES PRINCIPAIS (visão geral)
+
+A plataforma Rotina Pets inclui (ou incluirá):
+
+Rotina Inteligente (dashboard completo)
+
+Adestramento Completo (guias básicos e avançados)
+
+Mundo Felino (enriquecimento e comportamento)
+
+Saúde em Dia (vacinas, vermífugos, consultas)
+
+Até 10 Pets (multi-perfil)
+
+Blog Exclusivo
+
+Lembretes Inteligentes
+
+Histórico de Saúde
+
+Rotina Unificada
+
+Quiz Rápido
+
+Guias Exclusivos
+
+Cadastro Gratuito
+
+Trackers de hábitos
+
+Planners personalizados
+
+Calculadoras de ração
+
+Quizzes de personalidade
+
+Funcionalidades para cães e gatos
+
+📌 ROADMAP ESTENDIDO COMPLETO (35 funcionalidades)
+
+(A IA DEVE IMPLEMENTAR OU AJUSTAR O SISTEMA CONFORME CADA ITEM)
+
+Cada item contém nome, descrição, instruções técnicas e critérios de aceitação.
+
+1. Rotina_Inteligente_Dashboard
+
+Dashboard unificado com hábitos, saúde e próximos eventos.
+Instruções: Criar componente SPA responsivo, endpoint /api/dashboard.
+Critérios: carregar <1s com cache.
+
+2. Cadastro_Pets_Multipos
+
+Cada usuário pode cadastrar até 10 pets.
+Instruções: Criar CRUD completo com upload.
+Critérios: validação do limite.
+
+3. Agenda_Unificada
+
+Agenda pessoal + pets.
+Instruções: usar FullCalendar ou similar.
+Critérios: criar/editar/arrastar eventos.
+
+4. Lembretes_Inteligentes
+
+Notificações automáticas via push/email.
+Instruções: criar filas e workers.
+Critérios: logs de envio + retry.
+
+5. Histórico_Saude
+
+Peso, remédios, vacinas, consultas, gráficos.
+Instruções: gráfico interativo + export.
+Critérios: série temporal correta.
+
+6. Calculadora_Racao_Pro
+
+Cálculo por idade, peso e porte.
+Instruções: endpoint dedicado.
+Critérios: recomendação + salvar hábito.
+
+7. Trackers_de_Habitos
+
+Check-ins diários para tutor e pets.
+Instruções: streaks e metas.
+Critérios: resumo semanal.
+
+8. Planner_Personalizado
+
+Templates de rotina aplicáveis ao pet.
+Instruções: CRUD de templates.
+Critérios: aplicar → gerar eventos.
+
+9. Quiz_Rapido_Personalizado
+
+Retorna plano recomendado.
+Instruções: motor de regras.
+Critérios: respostas + CTA.
+
+10. Guias_Adestramento_Basico
+
+Sentar, ficar, vir etc.
+Instruções: CMS + checklist.
+Critérios: marcar passos.
+
+11. Guias_Adestramento_Avancado
+
+Soluções comportamentais.
+Instruções: Tags e busca avançada.
+Critérios: relacionado com perfil.
+
+12. Guia_Enriquecimento_Felino
+
+Atividades ambientais.
+Instruções: templates semanais.
+Critérios: integração Tracker.
+
+13. Guia_Cuidados_Gatos_General
+
+Higiene, saúde, alimentação.
+Instruções: quiz + CMS.
+Critérios: score final.
+
+14. Blog_Conteudo_Educativo
+
+Artigos semanais.
+Instruções: SEO + agendamento.
+Critérios: publicação controlada.
+
+15. Lembrete_Vacinas_e_Vermifugos
+
+Esquemas automáticos por idade.
+Instruções: gerador de calendário.
+Critérios: lembretes programados.
+
+16. Agendamento_Consultas
+
+Integração com clínicas.
+Instruções: API ou formulário.
+Critérios: status do agendamento.
+
+17. Controle_Passeios
+
+Registro de rotas (GPS opcional).
+Instruções: importação GPX.
+Critérios: mapa + estatísticas.
+
+18. Registro_Banho_Tosa
+
+Histórico com anexos.
+Instruções: upload seguro.
+Critérios: tabela anual.
+
+19. Relatorios_de_Saude
+
+PDF/CSV com dados completos.
+Instruções: export server-side.
+Critérios: downloads funcionais.
+
+20. Notificacoes_Multiplataforma
+
+Configurações por canal.
+Instruções: push/email/SMS.
+Critérios: opt-in/out.
+
+21. Segurança_e_Privacidade
+
+LGPD/GDPR completos.
+Instruções: export/deletar dados.
+Critérios: logs de consentimento.
+
+22. Integracao_App_Movel
+
+App nativo ou PWA avançado.
+Instruções: sincronização real-time.
+Critérios: push funcionando.
+
+23. Single_SignOn
+
+Google/Apple/Facebook.
+Instruções: OAuth2.
+Critérios: login completo.
+
+24. Marketplace_Profissionais
+
+Veterinários e adestradores.
+Instruções: model de reviews.
+Critérios: contato habilitado.
+
+25. Calculadora_Custo_Anual
+
+Estimativa financeira.
+Instruções: coleta automática.
+Critérios: relatório anual.
+
+26. Integracao_Labs_Clinicos
+
+Exames (PDF/JSON).
+Instruções: OCR opcional.
+Critérios: extração básica.
+
+27. Sistema_de_Recompensas
+
+Gamificação com badges.
+Instruções: engine de achievements.
+Critérios: badges desbloqueáveis.
+
+28. Permissoes_e_Compartilhamento
+
+Família/pet-sitter.
+Instruções: roles + tokens.
+Critérios: revogação funcional.
+
+29. API_Publica_v1
+
+Sincronização com parceiros.
+Instruções: API key + rate-limit.
+Critérios: Swagger completo.
+
+30. Offline_Mode (PWA)
+
+Funcional offline.
+Instruções: service worker.
+Critérios: sync ao reconectar.
+
+31. Assistente_IA_Conversacional
+
+IA que ajuda com rotinas e dúvidas.
+Instruções: integrar LLM com disclaimers.
+Critérios: respostas adequadas.
+
+32. Sistema_de_Pagamentos
+
+Premium/freemium.
+Instruções: Stripe/PayPal.
+Critérios: billing funcionando.
+
+33. Analytics_e_Metrics
+
+Telemetria completa.
+Instruções: GA4/Amplitude.
+Critérios: dashboards internos.
+
+34. Internacionalizacao_i18n
+
+PT-BR + EN.
+Instruções: bibliotecas i18n.
+Critérios: chave/lang switch.
+
+35. Testes_Automatizados_e_CI_CD
+
+Testes unitários, integração e pipeline.
+Instruções: Jest + GitHub Actions.
+Critérios: 70% cobertura.
+
+📌 INSTRUÇÕES TÉCNICAS GERAIS PARA A IA DESENVOLVEDORA
+
+A IA deve:
+
+Implementar tudo com frontend em React + Tailwind.
+
+Backend preferencialmente em Node.js / NestJS.
+
+Banco principal: PostgreSQL.
+
+Cache/filas: Redis.
+
+Uploads: AWS S3.
+
+Estrutura APIs: /api/v1/....
+
+Documentar usando Swagger/OpenAPI.
+
+Criar sistema seguro conforme LGPD.
+
+Sempre fornecer endpoints limpos, com validação e tratamento de erros.
+
+Criar logs estruturados + monitoramento.
+
+Respeitar boas práticas de UX/UI.
+
+Criar camadas independentes:
+
+UI → Services → API → Database
+
+Implementar testes automatizados desde o início.
+
+📌 MÉTRICAS DE SUCESSO
+
+A IA deve monitorar e otimizar:
+
+DAU/MAU
+
+Taxa de ativação
+
+Retenção 7 e 30 dias
+
+Adoção de rotinas
+
+Uso de lembretes
+
+Engajamento em saúde
+
+Conversão premium
+
+📌 O QUE A IA DEVE FAZER AGORA
+
+Com base neste prompt:
+
+Implementar as 35 funcionalidades, priorizando as de ALTA.
+
+Criar documentação, testes e arquitetura completa.
+
+Sugerir melhorias contínuas.
+
+Corrigir e otimizar qualquer parte do sistema automaticamente.
+
+Garantir que o site Rotina Pets funcione com alto desempenho, segurança e usabilidade.

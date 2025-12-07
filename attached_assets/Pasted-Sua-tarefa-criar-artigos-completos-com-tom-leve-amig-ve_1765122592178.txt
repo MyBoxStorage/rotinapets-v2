@@ -1,0 +1,158 @@
+Sua tarefa é criar artigos completos, com tom leve, amigável, instrutivo e visualmente rico, seguindo o estilo dos artigos demonstrados no site.
+
+📌 1. Estrutura obrigatória de todos os artigos
+
+Cada artigo deve incluir:
+
+1. Título chamativo
+2. Subtítulo explicativo
+3. Introdução curta e envolvente
+4. 5–10 seções com subtítulos claros
+5. Bullet points quando relevante
+6. Passo a passo sempre que possível
+7. Orientações práticas
+8. Pelo menos 1 imagem IA por seção
+(imagem no estilo: fotografia natural, iluminação suave, pets felizes em ambientes domésticos)
+9. CTA final: "Confira mais dicas em rotinapets.com"
+
+📌 2. Categorias e quantidade de artigos
+
+Você deve gerar:
+
+🧘 A. Bem-estar Mental (5 artigos)
+
+Temas obrigatórios:
+
+Meditação com pets
+
+Técnicas de respiração com participação do pet
+
+Mindfulness durante os cuidados diários
+
+Redução de ansiedade usando a rotina pet
+
+Conexão emocional tutor–pet
+
+🏃 B. Saúde Física (5 artigos)
+
+Temas obrigatórios:
+
+Exercícios matinais com pets
+
+Caminhadas estruturadas
+
+Rotina fit com cães idosos
+
+Alongamentos com gatos
+
+Treinos indoor com pets
+
+⏱️ C. Produtividade (5 artigos)
+
+Temas obrigatórios:
+
+Técnica Pomodoro com pausas para pets
+
+Organização da casa + rotina pet
+
+Gestão do tempo para tutores de múltiplos animais
+
+Redução de distrações causadas por pets
+
+Rotinas de foco compartilhadas tutor–pet
+
+🐶🐱 D. Cuidados com Pets (20 artigos) — caprichados!
+
+Temas obrigatórios:
+
+Enriquecimento ambiental para gatos
+
+Enriquecimento ambiental para cães
+
+Banho ideal para cada tipo de pelo
+
+Escovação e cuidados de pelagem
+
+Higiene bucal para cães
+
+Higiene bucal para gatos
+
+Guia de vacinação
+
+Vermífugos e antiparasitários
+
+Alimentação natural (introdução segura)
+
+Rações recomendadas por porte e idade
+
+Como montar rotina perfeita do seu pet
+
+Como evitar estresse em pets
+
+Como socializar filhotes
+
+Introdução de novo pet na casa
+
+Adestramento básico
+
+Enriquecimento olfativo
+
+Cuidados com pets idosos
+
+Segurança doméstica para pets
+
+Checklist mensal de saúde
+
+Como reconhecer sinais de doenças
+
+📌 3. Formato final solicitado
+
+Para cada artigo, gere:
+
+Título
+
+Resumo
+
+Texto completo
+
+Imagens IA (prompt detalhado para cada imagem)
+
+Tags
+
+Categoria
+
+Slug amigável
+
+📌 4. Estilo obrigatório
+
+Linguagem leve, clara e calorosa
+
+Parágrafos curtos
+
+Sempre incluir pets como parte da solução
+
+Evitar termos técnicos desnecessários
+
+Fornecer ações práticas e aplicáveis no dia a dia
+
+Imagens sempre com estilo realista, aconchegante, doméstico
+
+📌 5. Entregue tudo em formato JSON estruturado
+
+Modelo:
+
+{
+  "categoria": "...",
+  "slug": "...",
+  "titulo": "...",
+  "resumo": "...",
+  "artigo": "...",
+  "imagens": [
+     {"descricao": "...", "prompt_ia": "..."}
+  ],
+  "tags": ["...", "..."]
+}
+
+🎯 Objetivo final
+
+Gerar 35 artigos completos prontos para publicação no site Rotina Pets, cada um com conteúdo aprofundado, visualmente rico e estruturado para SEO.

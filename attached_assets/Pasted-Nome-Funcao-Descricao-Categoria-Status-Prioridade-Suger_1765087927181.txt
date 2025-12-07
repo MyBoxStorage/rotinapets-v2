@@ -1,0 +1,21 @@
+Nome_Funcao,Descricao,Categoria,Status,Prioridade_Sugerida
+Rotina_Inteligente_Dashboard,Dashboard interativo que unifica hábitos pessoais e cuidados dos pets,Rotina Pessoal / Multi-Pets,Prometida,Alta
+Cadastro_Pets_Multipos,Permite cadastrar até 10 pets diferentes com perfis individuais,Multi-Pets,Prometida,Alta
+Agenda_Pessoal_e_Pets,Agenda unificada com compromissos pessoais e atividades dos pets,Rotina Pessoal / Multi-Pets,Prometida,Alta
+Lembretes_Inteligentes,Alertas automáticos para datas importantes como vacinas, consultas e medicação,Saúde / Multi-Pets,Prometida,Alta
+Historico_Saude,Registro histórico de peso, medicamentos, consultas e vacinas de cada pet,Saúde / Multi-Pets,Prometida,Alta
+Calculadora_Racao,Calculadora para determinar quantidade ideal de ração conforme porte, idade ou peso do pet,Cuidados com Cães/Gatos,Prometida,Média
+Trackers_de_Habitos,Permite acompanhar hábitos diários (alimentação, passeios, medicação etc.) para tutor e pet,Rotina Pessoal / Cuidados com Cães/Gatos,Prometida,Média
+Planner_Personalizado,Planejador personalizável para rotina diária/semanal com atividades para pets e tutor,Rotina Pessoal / Multi-Pets,Prometida,Média
+Quiz_Rapido,Questionário para dar sugestões personalizadas conforme perfil do cachorro ou gato,Conteúdo Educativo / Cuidados com Cães/Gatos,Prometida,Média
+Guias_Adestramento_Basico,Conjunto de guias passo a passo para adestramento de cães (nível básico),Cuidados com Cães,Prometida,Alta
+Guias_Adestramento_Avancado,Guias para adestramento avançado e comportamental de cães,Cuidados com Cães,Prometida,Média
+Guia_Enriquecimento_Felino,Guia com dicas de enriquecimento ambiental e bem-estar para gatos,Cuidados com Gatos,Prometida,Alta
+Guia_Cuidados_Gatos,Recomendações gerais de higiene, alimentação e comportamento para gatos,Cuidados com Gatos,Prometida,Média
+Blog_Conteudo_Educativo,Artigos semanais sobre nutrição, comportamento e bem-estar animal,Conteúdo Educativo,Prometida,Média
+Lembrete_Vacinas_e_Vermifugos,Alertas específicos para vacinas, vermífugos e controle de medicação,Saúde / Multi-Pets,Prometida,Alta
+Agendamento_Consultas,Ferramenta para agendar consultas veterinárias e compromissos de saúde do pet,Saúde / Multi-Pets,Prometida,Média
+Controle_Passeios,Permite planejar e registrar passeios para cães, Cuidados com Cães,Prometida,Média
+Registro_Banho_Tosa,Permite registrar datas de banho e tosa dos pets,Cuidados com Cães/Gatos,Prometida,Baixa
+Relatorios_de_Saude,Relatórios ou resumos da saúde dos pets ao longo do tempo,Saúde / Multi-Pets,Prometida,Média
+Notificacoes_Multiplataforma,Envio de notificações automáticas via app/email para lembretes importantes,Rotina Pessoal / Saúde,Prometida,Alta

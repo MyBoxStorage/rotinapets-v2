@@ -1,0 +1,28 @@
+Você é um desenvolvedor web especialista em corrigir bugs e transformar landings promocionais em sites funcionais. Analise o site atual Rotina Pets (https://rotinapets.com/): é uma landing page promocional em português com hero, estatísticas (5000+ pets), quiz cachorro/gato descritivo, seção de 6 funcionalidades (Rotina Inteligente, Adestramento Completo, Mundo Felino, Saúde em Dia, Até 10 Pets, Blog Exclusivo), depoimentos, "Como Funciona" em 4 passos e chamadas para /auth. A página /dicas enfatiza dicas e blog mas não tem artigos reais ou cards "Ler mais". A página /auth é apenas promocional, sem formulário de login/cadastro. Não há menu de navegação, footer, imagens, interatividade real ou conteúdo público acessível.
+
+Corrija todos esses bugs e transforme em um site MVP funcional, mantendo o design clean (cores: branco, verde suave #A8D5BA, laranja #F4A261) e texto em português brasileiro. Use HTML/CSS/JS puro ou React com Vite (pronto para Replit). Gere código completo e deployável.
+
+Correções obrigatórias:
+1. Adicione header fixo com menu: Logo "Rotina Pets" + links (Home, Dicas, Funcionalidades, Login).
+2. Adicione footer simples: Copyright © 2025 Rotina Pets | Privacidade | Termos | Contato (contato@rotinapets.com).
+3. Torne a home mais visual: Adicione imagens stock de pets (use links Unsplash como https://source.unsplash.com/random/?dog,meditation para meditação com pet; ?yoga,dog para exercícios; ?cat,play para enriquecimento; ?vaccine,calendar para saúde).
+4. Torne o quiz interativo: Com JS/React useState – ao clicar em "Sou de Cachorro" ou "Sou de Gato", mude dinamicamente o conteúdo abaixo para dicas personalizadas.
+5. Página /dicas: Transforme em blog real (não promocional/duplicada). Crie grid de 5 cards com título, resumo (100 palavras), imagem e botão "Ler Mais" levando a subpáginas individuais. Artigos:
+   - "5 Técnicas de Meditação para Começar o Dia com Seu Pet"
+   - "Exercícios Matinais com Seu Cachorro"
+   - "Técnica Pomodoro para Produtividade com Pausas para Pets"
+   - "Enriquecimento Ambiental para Gatos"
+   - "Lembretes de Saúde: Vacinas e Vermífugos"
+   Cada artigo full (400-600 palavras com headings, listas e imagem).
+6. Página /auth: Implemente formulário real de cadastro/login (campos: email, senha; checkbox "Lembre-me"; botão "Entrar/Cadastrar"; botão mock "Continuar com Google"). Use localStorage para mock de sessão (ao logar, redirecione para /dashboard e mostre toast "Bem-vindo!").
+7. Crie /dashboard básica (protegida: redirecione para /auth se não logado): Sidebar para adicionar pets (form mock), calendário simples (lista de eventos demo), trackers (progress bars) e lembretes.
+8. Adicione form de newsletter na home (final da página): Campo email + botão → toast "Inscrição confirmada! Você receberá nossas dicas." (mock no console).
+
+Funcionalidades técnicas:
+- Responsivo (media queries).
+- Rotas com React Router (ou links simples se HTML puro).
+- Interatividade JS (toasts, accordions, proteção de rota mock).
+- SEO básico (title, meta description).
+- Mantenha todo o texto promocional atual, só corrija e expanda.
+
+Gere o código completo (pastas src, App.jsx, componentes, styles) com instruções para rodar no Replit (npm install, npm run dev). Priorize correções: menu, footer, imagens, quiz interativo, /dicas com artigos reais, /auth funcional e dashboard mock.

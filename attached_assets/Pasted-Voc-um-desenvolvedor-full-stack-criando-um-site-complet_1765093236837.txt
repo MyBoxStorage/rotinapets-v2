@@ -1,0 +1,28 @@
+Você é um desenvolvedor full-stack criando um site completo para "Rotina Pets" no Replit. O site atual é uma landing page promocional estática em português (com seções: hero, quiz cachorro/gato estático, "Tudo que você precisa" com 6 funcionalidades, "Como Funciona" em 4 passos, depoimentos, lembretes inteligentes, estatísticas como 5000+ pets, e chamadas para /auth). A página /dicas replica parcialmente a home, e /auth está vazia. Melhore isso criando um app funcional com React (use Vite template no Replit) + React Router para rotas.
+
+Requisitos:
+- Design clean: Cores branco, verde suave (#A8D5BA), laranja (#F4A261). Fontes sans-serif. Responsivo (mobile-first).
+- Header fixo: Logo "Rotina Pets" + menu (Home, Dicas, Funcionalidades, Login).
+- Footer simples: Copyright e links.
+- Páginas:
+  1. Home (/): Mantenha o conteúdo atual (hero, quiz agora INTERATIVO com JS: clique em "Sou de Cachorro" ou "Sou de Gato" muda texto abaixo para dicas personalizadas), seção de funcionalidades com cards (ícones SVG simples), depoimentos, "Como Funciona", estatísticas, botão newsletter (form email mock que mostra toast "Inscrição confirmada!").
+  2. /dicas: Página de blog real (não duplicada!). Grid de 5 cards com artigos (título, resumo, imagem placeholder Unsplash de pets, botão "Ler Mais" levando a subpáginas como /dicas/meditacao). Artigos iniciais:
+     - "5 Técnicas de Meditação para Começar o Dia com Seu Pet"
+     - "Exercícios Matinais com Seu Cachorro"
+     - "Técnica Pomodoro para Produtividade com Pausas para Pets"
+     - "Enriquecimento Ambiental para Gatos"
+     - "Lembretes de Saúde: Vacinas e Vermífugos"
+     Cada artigo full em subpágina (texto 400-600 palavras gerado por você, com headings e listas).
+  3. /funcionalidades: Detalhes expandidos das 6 features com accordions JS.
+  4. /auth: Form real de login/cadastro (email/senha mock com localStorage: ao logar, salva "loggedIn: true" e redireciona para /dashboard; botão Google mock).
+  5. /dashboard (protegida: se não logado, redireciona para /auth): Dashboard simples com sidebar (adicionar pets mock), calendário básico (lista de eventos), trackers (progress bars para hábitos), lembretes demo.
+
+Funcionalidades técnicas:
+- Use React + React Router Dom para rotas.
+- Interatividade: useState para quiz, auth mock, accordions.
+- Proteção simples de rota no dashboard.
+- Toast para mensagens (ex.: inscrição confirmada).
+- Imagens: Use links Unsplash (ex.: https://source.unsplash.com/random/?dog,yoga).
+- SEO: <title> e meta description.
+
+Gere o código completo: package.json, vite.config.js, App.jsx, main.jsx, componentes separados (Header, Footer, Quiz, etc.), e pastas src/pages. Inclua instruções para rodar no Replit (npm install, npm run dev). Torne deployável no Replit com porta correta.
